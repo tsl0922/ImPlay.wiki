@@ -12,6 +12,10 @@ Select a Glyph Ranges for your language in `Help-Settings-Font`, you may want to
 
 Add `force-window` and `idle=yes` to your `mpv.conf`.
 
+### How to use mpv's config (or portable_config)
+
+Enable `Use mpv's config dir` on `Help-Settings`, it will take effect after restart.
+
 ### How to save options changed in context menu?
 
 mpv related options changed in context menu won't be saved by ImPlay, you need to change `mpv.conf` to persist it. For example, add `no-border` to `mpv.conf` will disable window border.
@@ -20,4 +24,4 @@ Visit [Manual](https://mpv.io/manual/stable/#configuration-files) to discover mo
 
 ### How to change key bindings?
 
-Change `input.conf` ([default](https://github.com/mpv-player/mpv/blob/master/etc/input.conf), [Manual](https://mpv.io/manual/stable/#input-conf)).
+Change mpv's `input.conf` ([default](https://github.com/mpv-player/mpv/blob/master/etc/input.conf), [Manual](https://mpv.io/manual/stable/#input-conf)).
