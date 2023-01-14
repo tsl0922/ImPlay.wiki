@@ -12,9 +12,9 @@ Select a Glyph Ranges for your language in `Help-Settings-Font`, you may want to
 
 Add `force-window` and `idle=yes` to your `mpv.conf`.
 
-### How to use mpv's config (or portable_config)
+### How to use mpv's config dir (or portable_config)?
 
-Enable `Use mpv's config dir` on `Help-Settings`, it will take effect after restart.
+ImPlay uses it's own config dir for libmpv by default. To use mpvs config dir, enable `Use mpv's config dir` on `Help-Settings`, it will take effect after restart.
 
 ### How to save options changed in context menu?
 
