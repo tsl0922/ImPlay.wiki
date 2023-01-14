@@ -20,8 +20,8 @@ ImPlay uses it's own config dir for libmpv by default. To use mpvs config dir, e
 
 mpv related options changed in context menu won't be saved by ImPlay, you need to change `mpv.conf` to persist it. For example, add `no-border` to `mpv.conf` will disable window border.
 
-Visit [Manual](https://mpv.io/manual/stable/#configuration-files) to discover more options that can be used in `mpv.conf` ([default](https://github.com/mpv-player/mpv/blob/master/etc/mpv.conf)).
+Visit [Manual](https://mpv.io/manual/stable/#configuration-files) to discover more options that can be used in [mpv.conf](https://github.com/mpv-player/mpv/blob/master/etc/mpv.conf).
 
 ### How to change key bindings?
 
-Change mpv's `input.conf` ([default](https://github.com/mpv-player/mpv/blob/master/etc/input.conf), [Manual](https://mpv.io/manual/stable/#input-conf)).
+Change mpv's [input.conf](https://github.com/mpv-player/mpv/blob/master/etc/input.conf) ([Manual](https://mpv.io/manual/stable/#input-conf)).
