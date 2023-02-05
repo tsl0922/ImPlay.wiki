@@ -1,5 +1,3 @@
-# Compiling
-
 ### Linux
 
 ##### Ubuntu
