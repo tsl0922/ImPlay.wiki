@@ -1,4 +1,4 @@
-# Built in commands
+# Scripting Interface
 
 ImPlay has builtin commands that can be called with `script-message-to`.
 
