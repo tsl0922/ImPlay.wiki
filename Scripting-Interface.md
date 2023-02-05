@@ -1,5 +1,3 @@
-# Scripting Interface
-
 > Read [LUA SCRIPTING](https://mpv.io/manual/stable/#lua-scripting) first if you're new to mpv Scripting.
 
 ImPlay has builtin commands that can be called with `script-message-to`.
