@@ -9,11 +9,11 @@ ImPlay depends on the following external libraries:
 ### Cmake Options
 
 - `USE_OPENGL_ES2`: Compile with OpenGL ES 2.0 backend
-- `USE_PATCHED_GLFW`: Compile glfw with patches for features that not suppored by upstream.
+- `USE_PATCHED_GLFW`: Compile glfw with patches for features that not suppored by upstream (requires [dependencies](https://www.glfw.org/docs/latest/compile.html#compile_deps) to be installed)
   - macOS open with support (https://github.com/glfw/glfw/pull/1579)
   - window dragging support (https://github.com/glfw/glfw/pull/987)
 - `USE_MPV_WIN_BUILD`: Use Prebuilt static mpv dll on Windows
-- `USE_XDG_PORTAL`: Use xdg-desktop-portal for file dialogs on Linux
+- `USE_XDG_PORTAL`: Use xdg-desktop-portal for file dialogs on Linux (requires `dbus-1` dev package to be installed)
 
 ### Linux
 
