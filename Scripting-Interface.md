@@ -39,3 +39,4 @@ For example, run `script-message-to implay command-palette playlist` will show c
 - `metrics`: show Metrics & Debug window
 - `settings`: show Settings window
 - `about`: show About window
+- `show-message <title> <message>`: show a modal dialog with the title and message
