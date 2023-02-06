@@ -14,6 +14,7 @@ ImPlay depends on the following external libraries:
   - [window dragging support](https://github.com/glfw/glfw/pull/987)
 - `USE_MPV_WIN_BUILD`: Windows only, Use Prebuilt static mpv dlls on from [mpv-winbuild-cmake](https://github.com/shinchiro/mpv-winbuild-cmake)
 - `USE_XDG_PORTAL`: Linux only, Use [xdg-desktop-portal](https://github.com/flatpak/xdg-desktop-portal) for file dialogs (requires `dbus-1` dev package to be installed)
+- `CREATE_PACKAGE`: Create binary packages with CPack
 
 ### Linux
 
