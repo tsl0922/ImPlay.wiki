@@ -9,7 +9,7 @@ ImPlay depends on the following external libraries:
 ### Cmake Options
 
 - `USE_OPENGL_ES2`: Compile with OpenGL ES 2.0 backend
-- `USE_OPENGL_ES3`: Compile with OpenGL ES 3.2 backend
+- `USE_OPENGL_ES3`: Compile with OpenGL ES 3.0 backend
 - `USE_PATCHED_GLFW`: Compile glfw with patches for features that not suppored by upstream (requires [dependencies](https://www.glfw.org/docs/latest/compile.html#compile_deps) to be installed)
   - [macOS open with support](https://github.com/glfw/glfw/pull/1579)
   - [window dragging support](https://github.com/glfw/glfw/pull/987)
