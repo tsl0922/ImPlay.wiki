@@ -25,10 +25,9 @@ sudo apt-get install -y build-essential cmake git pkg-config \
 git clone https://github.com/tsl0922/ImPlay.git
 mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=RELEASE ..
-cmake --build . --target package
+cmake --build .
+cmake --install .
 ```
-
-This will build a deb package.
 
 ### macOS
 
@@ -38,7 +37,7 @@ Install [Homebrew](https://brew.sh), and run:
 brew install cmake git mpv freetype2 pkg-config
 git clone https://github.com/tsl0922/ImPlay.git
 mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE=RELEASE -DUSE_PATCHED_GLFW=ON ..
+cmake -DCMAKE_BUILD_TYPE=RELEASE -DUSE_PATCHED_GLFW=ON -DCREATE_PACKAGE=ON ..
 cmake --build . --target package
 ```
 
@@ -52,7 +51,7 @@ Install [msys2](https://www.msys2.org), and open the `MSYS2 MINGW64` shell:
 pacman -S base-devel git p7zip mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-freetype
 git clone https://github.com/tsl0922/ImPlay.git
 mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE=RELEASE -DUSE_PATCHED_GLFW=ON -DUSE_OPENGL_ES2=ON ..
+cmake -DCMAKE_BUILD_TYPE=RELEASE -DUSE_PATCHED_GLFW=ON -DUSE_OPENGL_ES3=ON -DCREATE_PACKAGE=ON ..
 cmake --build . --target package
 ```
 
