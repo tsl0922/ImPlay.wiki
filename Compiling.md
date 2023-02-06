@@ -6,6 +6,15 @@ ImPlay depends on the following external libraries:
 - libmpv
 - freetype2
 
+### Cmake Options
+
+- `USE_OPENGL_ES2`: Compile with OpenGL ES 2.0 backend
+- `USE_PATCHED_GLFW`: the patched glfw includes patches for features that not suppored by upstream.
+  - macOS open with support
+  - window dragging support
+- `USE_MPV_WIN_BUILD`: Use Prebuilt static mpv dll on Windows
+- `USE_XDG_PORTAL`: Use xdg-desktop-portal for file dialogs on Linux
+
 ### Linux
 
 ##### Ubuntu
