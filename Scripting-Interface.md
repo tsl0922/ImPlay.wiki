@@ -30,7 +30,7 @@ For example, run `script-message-to implay command-palette playlist` will show c
   - `playlist`: show playlist
   - `chapters`: show chapters
   - `tracks <audio|video|sub>`: show tracks
-- `quickview <tab>`: show quick panel, tab can be:
+- `quickview <tab>`: show Quick Settings, tab can be:
   - `playlist`
   - `chapters`
   - `video`
