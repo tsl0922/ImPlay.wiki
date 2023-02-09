@@ -1,3 +1,5 @@
+> Tracking issue: https://github.com/tsl0922/ImPlay/issues/15
+
 libmpv provides OpenGL renderer API only, but it does not perform best on all platforms:
 
 - OpenGL is slower than D3D11 on Windows
@@ -10,5 +12,3 @@ Luckily, we can use translation layer like [ANGLE](https://github.com/google/ang
 OpenGL ES 2.0 support was added and used as default on windows now.
 
 > **NOTE:** EGL and GLESv2 dynamic libraries is required to run the GLES2 version of ImPlay, but not needed at build time. 
-
-Issue: https://github.com/tsl0922/ImPlay/issues/15
