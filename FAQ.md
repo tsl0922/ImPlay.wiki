@@ -16,6 +16,13 @@ Add `force-window` and `idle=yes` to your `mpv.conf`.
 
 ImPlay uses it's own config dir for libmpv by default. To use mpvs config dir, enable `Use mpv's config dir` on `Help-Settings`, it will take effect after restart.
 
+To make the context menu and command palette work, add the following lines to your mpv's `input.conf`:
+
+```
+MBTN_RIGHT   script-message-to implay context-menu    # show context menu
+Ctrl+Shift+p script-message-to implay command-palette # show command palette
+```
+
 ### How to save options changed in context menu?
 
 mpv related options changed in context menu won't be saved by ImPlay, you need to change `mpv.conf` to persist it. For example, add `no-border` to `mpv.conf` will disable window border.
