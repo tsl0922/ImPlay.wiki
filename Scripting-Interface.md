@@ -26,6 +26,7 @@ For example, run `script-message-to implay command-palette playlist` will show c
 - `load-conf <path>`: load mpv.conf, path should be absolute
 - `playlist-add-files`: show the playlist add files dialog
 - `playlist-add-folder`: show the playlist add folder dialog
+- `context-menu`: show context menu
 - `command-palette <args>..`: show command palette, args can be:
   - `bindings`: show input bindings
   - `playlist`: show playlist
