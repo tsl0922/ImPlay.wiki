@@ -33,6 +33,12 @@ Visit [Manual](https://mpv.io/manual/stable/#configuration-files) to discover mo
 
 ### How to change key bindings?
 
-Change mpv's [input.conf](https://github.com/mpv-player/mpv/blob/master/etc/input.conf) ([Manual](https://mpv.io/manual/stable/#input-conf)).
+Change mpv's [input.conf](https://github.com/mpv-player/mpv/blob/master/etc/input.conf) ([Manual](https://mpv.io/manual/stable/#input-conf)), you can find the `input.conf` that ImPlay used via `Tools - Open Config Dir`.
 
-You can find the `input.conf` that ImPlay used via `Tools - Open Config Dir`.
+#### How to disable Context Menu?
+
+Remove the `MBTN_RIGHT   script-message-to implay context-menu` line in `input.conf`.
+
+#### How to change key binding for command palette?
+
+Update the `Ctrl+Shift+p script-message-to implay command-palette` (or `Meta+Shift+p` on macOS) line in `input.conf`.
