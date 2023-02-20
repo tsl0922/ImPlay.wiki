@@ -34,3 +34,5 @@ Visit [Manual](https://mpv.io/manual/stable/#configuration-files) to discover mo
 ### How to change key bindings?
 
 Change mpv's [input.conf](https://github.com/mpv-player/mpv/blob/master/etc/input.conf) ([Manual](https://mpv.io/manual/stable/#input-conf)).
+
+You can find the `input.conf` that ImPlay used via `Tools - Open Config Dir`.
