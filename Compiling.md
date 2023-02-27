@@ -36,6 +36,7 @@ Install [Homebrew](https://brew.sh), and run:
 brew install cmake git mpv freetype2 pkg-config
 git clone https://github.com/tsl0922/ImPlay.git
 mkdir build && cd build
+export PKG_CONFIG_PATH=/usr/local/opt/libarchive/lib/pkgconfig
 cmake -DCMAKE_BUILD_TYPE=RELEASE -DUSE_PATCHED_GLFW=ON -DCREATE_PACKAGE=ON ..
 cmake --build . --target package
 ```
