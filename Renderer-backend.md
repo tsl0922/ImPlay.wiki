@@ -4,6 +4,7 @@ libmpv provides OpenGL renderer API only, but it does not perform best on all pl
 
 - OpenGL is slower than D3D11 on Windows
 - Apple deprecates OpenGL on macOS
+- Does not support `gpu-next` yet: https://github.com/mpv-player/mpv/issues/10810
 
 Upstream feature requests: [D3D11](https://github.com/mpv-player/mpv/issues/5979), [Vulkan](https://github.com/mpv-player/mpv/issues/6575)
 
