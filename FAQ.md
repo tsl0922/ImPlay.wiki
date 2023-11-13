@@ -2,7 +2,7 @@
 
 Install [mpv-osc-modern](https://github.com/maoiscat/mpv-osc-modern) and [thumbfast](https://github.com/po5/thumbfast).
 
-> **NOTE:** you need to change `thumbfast.lua` to make it work, find `local mpv_path = "mpv"` and change it to `local mpv_path = "ImPlay"`.
+> **NOTE:** to make thumbfast work, you need to set `mpv_path=ImPlay` in `script-opts/thumbfast.conf` .
 
 ### How to display non-English characters on interface?
 
