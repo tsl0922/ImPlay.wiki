@@ -42,3 +42,7 @@ Remove the `MBTN_RIGHT   script-message-to implay context-menu` line in `input.c
 #### How to change key binding for command palette?
 
 Update the `Ctrl+Shift+p script-message-to implay command-palette` (or `Meta+Shift+p` on macOS) line in `input.conf`.
+
+#### How to disable auto window resize on video size change?
+
+Add `auto-window-resize=no` to `mpv.conf`
