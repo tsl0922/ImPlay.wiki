@@ -20,3 +20,7 @@ If libmpv is compiled with vapoursynth support, then ImPlay should support it.
   ```
 5. Activate the profile via `Tools - Profiles` menu
 
+**Reference:**
+
+- https://github.com/shinchiro/mpv-winbuild-cmake/wiki/Setup-vapoursynth-for-mpv
+- https://github.com/mpvnet-player/mpv.net/wiki/Using-VapourSynth-in-mpv.net
