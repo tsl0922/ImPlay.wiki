@@ -1,6 +1,6 @@
 If libmpv is compiled with vapoursynth support, then ImPlay should support it.
 
-Example on windows:
+**Example usage on Windows:**
 
 1. [Install VapourSynth Portable](https://www.vapoursynth.com/doc/installation.html#windows-installation-portable)
 2. Add VapourSynth install dir to the top of Windows PATH environment variable
