@@ -1,9 +1,3 @@
-### How do you make OSC like screenshots on README?
-
-Install [mpv-osc-modern](https://github.com/maoiscat/mpv-osc-modern) and [thumbfast](https://github.com/po5/thumbfast).
-
-> **NOTE:** to make thumbfast work, you need to set `mpv_path=ImPlay` in `script-opts/thumbfast.conf` .
-
 ### How to display non-English characters on interface?
 
 Select a Glyph Ranges for your language in `Help-Settings-Font`, you may want to select a custom font if you don't like the embeded one.
@@ -45,4 +39,10 @@ Update the `Ctrl+Shift+p script-message-to implay command-palette` (or `Meta+Shi
 
 #### How to disable auto window resize on video size change?
 
-Add `auto-window-resize=no` to `mpv.conf`
+Add `auto-window-resize=no` to `mpv.conf`.
+
+#### How to play Low FPS video on high refresh rate monitor smoothly?
+
+Add `video-sync=display-resample` and `override-display-fps=60` to `mpv.conf` (change `60` to your monitor's refresh rate).
+
+> **NOTE:** `override-display-fps` is renamed to `display-fps-override` in mpv `0.37.0`
