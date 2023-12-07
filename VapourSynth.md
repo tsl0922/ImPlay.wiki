@@ -3,7 +3,7 @@ If libmpv is compiled with vapoursynth support, then ImPlay should support it.
 **Example usage on Windows:**
 
 1. [Install VapourSynth Portable](https://www.vapoursynth.com/doc/installation.html#windows-installation-portable)
-2. Add VapourSynth install dir to the top of Windows PATH environment variable
+2. Add VapourSynth install dir to the top of Windows `PATH` environment variable
 3. Create `mpv.vpy` in ImPlay config dir (`Tools - Open Config Dir`):
   ```python
   from vapoursynth import core
@@ -23,4 +23,4 @@ If libmpv is compiled with vapoursynth support, then ImPlay should support it.
 **Reference:**
 
 - https://github.com/shinchiro/mpv-winbuild-cmake/wiki/Setup-vapoursynth-for-mpv
-- https://github.com/mpvnet-player/mpv.net/wiki/Using-VapourSynth-in-mpv.net
+- https://hooke007.github.io/unofficial/mpv_start.html#vapoursynth
